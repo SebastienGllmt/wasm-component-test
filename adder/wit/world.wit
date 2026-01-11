@@ -1,0 +1,7 @@
+package docs:adder@0.1.0;
+/// comment 1
+
+world adder {
+    /// comment 2
+    export test:foo/add;
+}

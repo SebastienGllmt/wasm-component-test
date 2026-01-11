@@ -1,0 +1,12 @@
+package test:foo;
+/// comment 3
+
+interface add {
+    /// comment 4
+    add: func(x: u32, y: u32) -> u32;
+}
+
+interface sub {
+    /// comment 5
+    sub: func(x: u32, y: u32) -> u32;
+}
